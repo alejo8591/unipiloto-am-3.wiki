@@ -139,3 +139,7 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 ### Firefox OS
 * [Quick Guide For Firefox OS App Development: Creating HTML5 based apps for Firefox OS](https://leanpub.com/quickguidefirefoxosdevelopment) **¡Nuevo!** 
 
+### Templates para RWD, Diseño Móvil para Apps **¡Nuevo!** 
+* [INTERFACE SKETCH](http://www.interfacesketch.com/) **¡Nuevo!** 
+* [Home Improving the User Experience](https://www.usability.gov/) **¡Nuevo!** 
+* [Materialize: Aprende sobre Material Design y nuestro Equipo De Desarrollo](http://materializecss.com/about.html) **¡Nuevo!** 
